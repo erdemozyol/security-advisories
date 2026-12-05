@@ -2,7 +2,7 @@
 
 Security research on open-source software by **Erdem Özyol**.
 
-I audit open-source code, reproduce my findings in a local lab, and report them privately to the maintainers. This repository lists **published** advisories only.
+I audit open-source code, reproduce my findings in a local lab, and report them privately to the maintainers. This repository lists **published** advisories only. It is not my full record: more reports are confirmed or still under coordinated disclosure, and I add them here once they are published.
 
 ## Published CVEs
 
